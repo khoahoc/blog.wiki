@@ -1,7 +1,9 @@
 Welcome to the blog wiki!
 
 
-`<?php 
+`
+<?php 
 
 phpinfo();
-?>`
+?>
+`
